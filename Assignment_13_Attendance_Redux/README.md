@@ -1,5 +1,7 @@
 # Assignment 13: Student Attendance Management System (Redux Toolkit)
 
+**Live Deployment:** https://assignment-13-attendance-redux.vercel.app
+
 A full-featured Student Attendance Management System built with **React 18**, **Vite**, **Redux Toolkit**, and **Recharts**.
 
 ## Redux Toolkit Concepts Implemented

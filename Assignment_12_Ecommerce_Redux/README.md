@@ -1,5 +1,7 @@
 # Assignment 12: E-Commerce Application (Redux Toolkit)
 
+**Live Deployment:** https://assignment-12-ecommerce-redux.vercel.app
+
 A full-featured E-Commerce application built with **React 18**, **Vite**, **React Router v6**, and **Redux Toolkit**.
 
 ## Redux Toolkit Concepts Implemented
