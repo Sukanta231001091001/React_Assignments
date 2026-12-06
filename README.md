@@ -1,6 +1,6 @@
 # React Assignments Repository
 
-This repository contains a collection of 11 React.js projects and assignments covering core to advanced React concepts, state management, routing, API integrations, context API, custom hooks, and interactive UI component development.
+This repository contains a collection of 13 React.js & Redux Toolkit projects and assignments covering core to advanced React concepts, state management, routing, API integrations, context API, custom hooks, Redux Toolkit slices/thunks/entity adapters/middleware, and interactive UI component development.
 
 ---
 
@@ -19,6 +19,8 @@ This repository contains a collection of 11 React.js projects and assignments co
 | 09 | **Assignment_09_Blog_CRUD** | Full-Featured Blog CRUD Application | Axios / Fetch, JSON Server integration, Modal Forms |
 | 10 | **Assignment_10_Movie_Search** | Movie Search & Discovery App | Custom `useDebounce` hook, OMDb API, Modal Preview |
 | 11 | **Assignment_11_React_Dashboard** | Modern React Analytics Dashboard | Reusable KPI Widgets, Charts, Data Filtering, Order Table |
+| 12 | **Assignment_12_Ecommerce_Redux** | E-Commerce Application | Redux Toolkit (`configureStore`, `createEntityAdapter`, `createAsyncThunk`, Middleware, Persistence, Vitest) |
+| 13 | **Assignment_13_Attendance_Redux** | Student Attendance Management System | Redux Toolkit (Multi-slice, Memoized Selectors, Duplicate Guard, Charts, CSV Export, Vitest) |
 
 ---
 
